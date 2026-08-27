@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Pet World is a Malaysian pet care company focused on improving the lives of pets through nutrition, innovation and care."
+  >
+
+  <title>Pet World — Nourishing Pets, Enriching Lives</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="Styling/styles.css">
+  <link rel="stylesheet" href="Styling/brands.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <a href="#home" class="brand" aria-label="Pet World homepage">
+        <img
+            src="Assets/Logo.png"
+            alt="Pet World"
+            class="brand-logo"
+        >
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html" class="active">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="commitment.html">Our Commitment</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="search-button"
+          type="button"
+          aria-label="Open search"
+          id="searchButton"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="M16 16L21 21"></path>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          id="menuToggle"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE MENU
+  ====================================================== -->
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#brands">Brands</a>
+      <a href="#company">Our Company</a>
+      <a href="#purpose">Sustainability</a>
+      <a href="#careers">Careers</a>
+      <a href="#newsroom">Newsroom</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="mobile-menu-footer">
+      <p>Nourishing pets.<br>Enriching lives.</p>
+      <span>Pet World Malaysia</span>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       SEARCH OVERLAY
+  ====================================================== -->
+
+  <div class="search-overlay" id="searchOverlay">
+    <button
+      class="search-close"
+      type="button"
+      aria-label="Close search"
+      id="searchClose"
+    >
+      ×
+    </button>
+
+    <div class="search-content">
+      <span class="eyebrow">Search Pet World</span>
+
+      <form class="search-form">
+        <input
+          type="search"
+          placeholder="What are you looking for?"
+          aria-label="Search"
+        >
+
+        <button type="submit">
+          Search
+        </button>
+      </form>
+    </div>
+  </div>
+
+    <main>
+
+  <!-- =====================================================
+       BRANDS HERO
+  ====================================================== -->
+
+  <section class="brands-hero">
+
+    <div class="brands-hero-image">
+      <img
+        src="Assets/Brand Hero.jpg"
+        alt="A cat and dog representing the Pet World family of brands"
+      >
+    </div>
+
+    <div class="brands-hero-overlay"></div>
+
+    <div class="page-inner brands-hero-inner">
+      <div class="brands-hero-content reveal">
+
+        <span class="eyebrow eyebrow-light">
+          Our Brands
+        </span>
+
+        <h1>
+          Nutrition for Every<br>
+          Stage, Need and Bond.
+        </h1>
+
+        <p>
+          Pet World brings together a family of trusted brands created
+          for different pets, lifestyles and nutritional needs—from
+          everyday nourishment to premium and veterinary-focused care.
+        </p>
+
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- =====================================================
+       PORTFOLIO INTRODUCTION
+  ====================================================== -->
+
+  <section class="brands-intro">
+    <div class="page-inner brands-intro-grid">
+      <div class="brands-intro-heading reveal">
+        <h2>
+          One Purpose.<br>
+          Five Distinct Brands.
+        </h2>
+      </div>
+
+      <div class="brands-intro-copy reveal">
+        <p class="brands-intro-lead">
+          Every Pet World brand has its own identity, audience and
+          nutritional focus.
+        </p>
+
+        <p>
+          Together, they allow us to support cats and dogs through
+          everyday meals, specialised formulas, premium experiences
+          and condition-focused nutrition.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       BRAND PORTFOLIO
+  ====================================================== -->
+
+  <section class="brand-portfolio">
+
+    <!-- PRODIET -->
+
+    <article class="brand-feature" data-category="cat">
+      <div class="page-inner brand-feature-grid">
+
+        <div class="brand-feature-image reveal">
+          <img
+            src="Assets/Brands/ProDiet Image.png"
+            alt="A cat with ProDiet nutrition products"
+          >
+        </div>
+
+        <div class="brand-feature-content reveal">
+
+          <div class="brand-logo-wrap">
+            <img
+              src="Assets/Brands/ProDiet Logo(2).jpg"
+              alt="ProDiet"
+              class="portfolio-brand-logo"
+            >
+          </div>
+
+          <span class="brand-type">
+            Complete Feline Nutrition
+          </span>
+
+          <h2>
+            Supporting Every<br>
+            Stage of a Cat’s Life.
+          </h2>
+
+          <p>
+            ProDiet creates accessible feline nutrition designed to
+            support cats from kittenhood through their adult and senior
+            years. Its portfolio includes dry food, wet food, treats
+            and hygiene products for everyday care.
+          </p>
+
+          <div class="brand-highlights">
+            <span>Kitten, adult and senior nutrition</span>
+            <span>Dry and wet food ranges</span>
+            <span>Treats and hygiene products</span>
+          </div>
+
+          <a
+            href="https://www.prodiet.com.my/"
+            class="brand-external-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn More
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </article>
+
+
+    <!-- PROBALANCE -->
+
+    <article class="brand-feature brand-feature-reverse" data-category="dog">
+      <div class="page-inner brand-feature-grid">
+
+        <div class="brand-feature-image reveal">
+          <img
+            src="Assets/Brands/ProBalance.png"
+            alt="An active dog with ProBalance nutrition"
+          >
+        </div>
+
+        <div class="brand-feature-content reveal">
+
+          <div class="brand-logo-wrap">
+            <img
+              src="Assets/Brands/ProBalance Logo.jpeg"
+              alt="ProBalance"
+              class="portfolio-brand-logo"
+            >
+          </div>
+
+          <span class="brand-type">
+            Complete Canine Nutrition
+          </span>
+
+          <h2>
+            More Energy.<br>
+            More Play.
+          </h2>
+
+          <p>
+            ProBalance supports active dogs of different breeds and
+            sizes through complete and balanced everyday nutrition.
+            Its portfolio spans dry food, wet food and snacks, with
+            specialised single-source protein options available.
+          </p>
+
+          <div class="brand-highlights">
+            <span>For dogs of different breeds and sizes</span>
+            <span>Dry food, wet food and snacks</span>
+            <span>Single-source protein options</span>
+          </div>
+
+          <a
+            href="https://www.probalance.com.my/"
+            class="brand-external-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn More
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </article>
+
+
+    <!-- DELIZIOS -->
+
+    <article class="brand-feature" data-category="cat">
+      <div class="page-inner brand-feature-grid">
+
+        <div class="brand-feature-image reveal">
+          <img
+            src="Assets/Brands/Delizios Image.png"
+            alt="A cat enjoying Delizios premium nutrition"
+          >
+        </div>
+
+        <div class="brand-feature-content reveal">
+
+          <div class="brand-logo-wrap">
+            <img
+              src="Assets/Brands/Delizios Logo(2).png"
+              alt="Delizios"
+              class="portfolio-brand-logo"
+            >
+          </div>
+
+          <span class="brand-type">
+            Premium Feline Indulgence
+          </span>
+
+          <h2>
+            Premium Taste.<br>
+            Thoughtful Nutrition.
+          </h2>
+
+          <p>
+            Delizios combines premium feline nutrition with distinctive
+            textures and flavours. Its ranges include dry food, broth,
+            soft jelly, mousse, whole-loin recipes and lickable treats.
+          </p>
+
+          <div class="brand-highlights">
+            <span>Human-grade bonito white meat selections</span>
+            <span>Multiple textures and feeding experiences</span>
+            <span>Responsibly sourced ingredients</span>
+          </div>
+
+          <a
+            href="https://www.delizios.com.my/"
+            class="brand-external-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn More
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </article>
+
+
+    <!-- LE GOURMET -->
+
+    <article class="brand-feature brand-feature-reverse" data-category="dog">
+      <div class="page-inner brand-feature-grid">
+
+        <div class="brand-feature-image reveal">
+          <img
+            src="Assets/Brands/LeGourmet Image.png"
+            alt="A dog with Le Gourmet nutrition products"
+          >
+        </div>
+
+        <div class="brand-feature-content reveal">
+
+          <div class="brand-logo-wrap">
+            <img
+              src="Assets/Brands/LeGourmet Logo.png"
+              alt="Le Gourmet"
+              class="portfolio-brand-logo"
+            >
+          </div>
+
+          <span class="brand-type">
+            Canine Care Beyond the Bowl
+          </span>
+
+          <h2>
+            Nourishment That<br>
+            Goes Beyond Love.
+          </h2>
+
+          <p>
+            Le Gourmet celebrates the connection between dogs and the
+            people who care for them. Its dry and wet food ranges are
+            positioned around nourishment, everyday care and helping
+            dogs thrive.
+          </p>
+
+          <div class="brand-highlights">
+            <span>Created for dogs</span>
+            <span>Dry food range</span>
+            <span>Wet food range</span>
+          </div>
+
+          <a
+            href="https://legourmet.com.my/"
+            class="brand-external-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn More
+            <span aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </article>
+
+
+    <!-- PROVET+ -->
+
+    <article
+        class="brand-feature"
+        data-category="cat dog veterinary"
+        >
+      <div class="page-inner brand-feature-grid">
+
+        <div class="brand-feature-image reveal">
+          <img
+            src="Assets/Brands/ProVet+ Images.png"
+            alt="A cat and dog representing ProVet Plus veterinary nutrition"
+          >
+
+        </div>
+
+        <div class="brand-feature-content reveal">
+
+          <div class="brand-logo-wrap">
+            <img
+              src="Assets/Brands/ProVet+(2).jpg"
+              alt="ProVet Plus"
+              class="portfolio-brand-logo"
+            >
+          </div>
+
+          <span class="brand-type">
+            Condition-Focused Veterinary Nutrition
+          </span>
+
+          <h2>
+            Targeted Support.<br>
+            Complete Nutrition.
+          </h2>
+
+          <p>
+            ProVet+ is a range of complete veterinary diets developed
+            around specific health conditions. Its formulas support
+            cats and dogs through targeted nutritional strategies and
+            functional ingredients.
+          </p>
+
+          <div class="brand-highlights">
+            <span>Formulas for cats and dogs</span>
+            <span>Condition-focused nutrition</span>
+            <span>Functional and veterinary-led formulation</span>
+          </div>
+
+          <a
+            href="provet.html"
+            class="brand-external-link"
+          >
+            Learn More
+            <span aria-hidden="true">→</span>
+          </a>
+
+        </div>
+
+      </div>
+    </article>
+
+  </section>
+
+  <!-- =====================================================
+       CLOSING CTA
+  ====================================================== -->
+
+  <section class="brands-cta">
+    <div class="page-inner brands-cta-grid reveal">
+
+      <div>
+        <span class="eyebrow eyebrow-light">
+          Find the Right Brand
+        </span>
+
+        <h2>
+          Better Choices for<br>
+          Better Lives.
+        </h2>
+      </div>
+
+      <div class="brands-cta-copy">
+        <p>
+          Learn more about our portfolio, explore our dedicated brand
+          websites or contact Pet World for product and distribution
+          enquiries.
+        </p>
+
+        <a href="contact.html" class="button">
+          Contact Pet World
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-inner footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="Pet World homepage">
+            <img
+                src="Assets/Logo.png"
+                alt="Pet World"
+                class="brand-logo"
+            >
+        </a>
+
+        <p>
+          Nourishing pets.<br>
+          Enriching lives.
+        </p>
+
+        <span class="footer-description">
+          Premium nutrition and care for a better world.
+        </span>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Company</h3>
+
+        <a href="#about">About Us</a>
+        <a href="#company">Our Company</a>
+        <a href="#">Leadership</a>
+        <a href="#">Manufacturing</a>
+        <a href="#purpose">Sustainability</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Brands</h3>
+
+        <a href="#">ProDiet</a>
+        <a href="#">ProBalance</a>
+        <a href="#">Delizios</a>
+        <a href="#">ProVet+</a>
+        <a href="#">View All Brands</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Connect</h3>
+
+        <a href="#newsroom">Newsroom</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+
+
+      <div class="footer-newsletter">
+        <h3>Stay Connected</h3>
+
+        <p>
+          Subscribe to receive company news, updates and stories.
+        </p>
+
+        <form class="newsletter-form">
+          <input
+            type="email"
+            placeholder="Your email address"
+            aria-label="Email address"
+            required
+          >
+
+          <button type="submit" aria-label="Subscribe">
+            →
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="section-inner footer-bottom">
+      <p>© 2026 Pet World. All rights reserved.</p>
+
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <script src="Scripts/script.js"></script>
+</body>
+</html>

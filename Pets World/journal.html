@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Pet World is a Malaysian pet care company focused on improving the lives of pets through nutrition, innovation and care."
+  >
+
+  <title>Pet World — Nourishing Pets, Enriching Lives</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="Styling/styles.css">
+  <link rel="stylesheet" href="Styling/journal.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <a href="#home" class="brand" aria-label="Pet World homepage">
+        <img
+            src="Assets/Logo.png"
+            alt="Pet World"
+            class="brand-logo"
+        >
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="commitment.html">Our Commitment</a>
+        <a href="journal.html" class="active">Journal</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="search-button"
+          type="button"
+          aria-label="Open search"
+          id="searchButton"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="M16 16L21 21"></path>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          id="menuToggle"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE MENU
+  ====================================================== -->
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="commitment.html">Our Commitment</a>
+        <a href="journal.html" class="active">Journal</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+    <div class="mobile-menu-footer">
+      <p>Nourishing pets.<br>Enriching lives.</p>
+      <span>Pet World Malaysia</span>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       SEARCH OVERLAY
+  ====================================================== -->
+
+  <div class="search-overlay" id="searchOverlay">
+    <button
+      class="search-close"
+      type="button"
+      aria-label="Close search"
+      id="searchClose"
+    >
+      ×
+    </button>
+
+    <div class="search-content">
+      <span class="eyebrow">Search Pet World</span>
+
+      <form class="search-form">
+        <input
+          type="search"
+          placeholder="What are you looking for?"
+          aria-label="Search"
+        >
+
+        <button type="submit">
+          Search
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="journal-hero">
+      <div class="page-inner journal-hero-grid">
+
+        <div class="journal-hero-copy reveal">
+          <span class="eyebrow">
+            Pet World Journal
+          </span>
+
+          <h1>
+            Stories, Guidance<br>
+            and Better Pet Care.
+          </h1>
+
+          <p>
+            Explore practical pet-care information, veterinary nutrition
+            insights, company updates and stories from across the
+            Pet World community.
+          </p>
+        </div>
+
+        <div class="journal-hero-image reveal">
+          <img
+            src="Assets/Journal.jpeg"
+            alt="A pet owner spending time with a cat and dog"
+          >
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         FEATURED STORY
+    ====================================================== -->
+
+    <section class="featured-story">
+      <div class="page-inner">
+
+        <div class="journal-section-heading reveal">
+          <span class="eyebrow">Featured Story</span>
+        </div>
+
+        <article class="featured-story-grid reveal">
+
+          <a href="#" class="featured-story-image" aria-label="Read featured article">
+            <img
+              src="Assets/Pets.webp"
+              alt="Clean and hygienic cat nutrition production"
+            >
+          </a>
+
+          <div class="featured-story-content">
+            <div class="article-meta">
+              <span>Featured</span>
+              <span>Pet Care</span>
+            </div>
+
+            <h2>
+              The Suci Bersih Standard:
+              Why Purity and Hygiene Matter
+              Across Pet World’s Cat Range
+            </h2>
+
+            <p>
+              A closer look at the standards, processes and careful
+              practices behind trusted nutrition for cats.
+            </p>
+
+            <a href="sucibersih.html" class="journal-link">
+              Read Article
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         CATEGORIES
+    ====================================================== -->
+
+    <section class="journal-categories">
+      <div class="page-inner">
+
+        <div class="journal-section-heading reveal">
+          <span class="eyebrow eyebrow-light">Browse by Topic</span>
+
+          <span class="section-count section-count-light">06</span>
+        </div>
+
+        <div class="journal-category-grid">
+
+          <a href="#" class="journal-category reveal">
+            <span>Business</span>
+            <strong>05</strong>
+          </a>
+
+          <a href="#" class="journal-category reveal">
+            <span>Cat</span>
+            <strong>03</strong>
+          </a>
+
+          <a href="#" class="journal-category reveal">
+            <span>Dog</span>
+            <strong>06</strong>
+          </a>
+
+          <a href="#" class="journal-category reveal">
+            <span>Featured</span>
+            <strong>11</strong>
+          </a>
+
+          <a href="#" class="journal-category reveal">
+            <span>Food for Thought</span>
+            <strong>01</strong>
+          </a>
+
+          <a href="#" class="journal-category reveal">
+            <span>Pets</span>
+            <strong>18</strong>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         LATEST ARTICLES
+    ====================================================== -->
+
+    <section class="latest-articles">
+      <div class="page-inner">
+
+        <div class="latest-heading reveal">
+          <div>
+            <span class="eyebrow">Latest Articles</span>
+
+            <h2>
+              New Perspectives<br>
+              for Pet Owners.
+            </h2>
+          </div>
+
+          <p>
+            Read the latest guidance and stories from Pet World,
+            covering nutrition, pet wellbeing and company developments.
+          </p>
+        </div>
+
+        <div class="article-grid">
+
+          <article class="article-card reveal">
+            <a href="#" class="article-card-image">
+              <img
+                src="Assets/Journal/provet-vitality.jpg"
+                alt="Pet owner caring for a recovering pet"
+              >
+            </a>
+
+            <div class="article-card-body">
+              <div class="article-meta">
+                <span>Featured</span>
+                <span>Pets</span>
+              </div>
+
+              <h3>
+                Hope for Your Pet: The New First Treatment Option
+                with ProVet+ Vitality Support
+              </h3>
+
+              <p>
+                An introduction to targeted nutritional support for pets
+                that need additional care during recovery.
+              </p>
+
+              <a href="#" class="journal-link">
+                Read Article
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="article-card reveal">
+            <a href="#" class="article-card-image">
+              <img
+                src="Assets/Journal/cat-urinary-health.jpg"
+                alt="Cat resting at home"
+              >
+            </a>
+
+            <div class="article-card-body">
+              <div class="article-meta">
+                <span>Featured</span>
+                <span>Pets</span>
+              </div>
+
+              <h3>
+                The Silent Killer: What Malaysian Cat Owners
+                Should Know About Urinary Disease and CKD
+              </h3>
+
+              <p>
+                An awareness-focused overview encouraging cat owners
+                to recognise concerns early and seek veterinary advice.
+              </p>
+
+              <a href="#" class="journal-link">
+                Read Article
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="article-card reveal">
+            <a href="#" class="article-card-image">
+              <img
+                src="Assets/Journal/bioactive-technology.jpg"
+                alt="Veterinary nutrition research"
+              >
+            </a>
+
+            <div class="article-card-body">
+              <div class="article-meta">
+                <span>Featured</span>
+                <span>Pets</span>
+              </div>
+
+              <h3>
+                ProVet+ Veterinary Diets: How Bioactive Technology
+                Is Redefining Pet Recovery
+              </h3>
+
+              <p>
+                A look at how specialised nutrition and functional
+                formulation can support veterinary care.
+              </p>
+
+              <a href="#" class="journal-link">
+                Read Article
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="article-card reveal">
+            <a href="#" class="article-card-image">
+              <img
+                src="Assets/Journal/chronic-relapse.jpg"
+                alt="Dog eating a specialised meal"
+              >
+            </a>
+
+            <div class="article-card-body">
+              <div class="article-meta">
+                <span>Featured</span>
+                <span>Pets</span>
+              </div>
+
+              <h3>
+                Breaking the Cycle: Could a New Diet Help
+                Overcome Your Pet’s Chronic Relapse?
+              </h3>
+
+              <p>
+                Exploring the role carefully selected nutrition may play
+                within a wider veterinary treatment plan.
+              </p>
+
+              <a href="#" class="journal-link">
+                Read Article
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="article-card reveal">
+            <a href="#" class="article-card-image">
+              <img
+                src="Assets/Journal/cat-nutrition.jpg"
+                alt="Cat beside a bowl of food"
+              >
+            </a>
+
+            <div class="article-card-body">
+              <div class="article-meta">
+                <span>Cat</span>
+                <span>Nutrition</span>
+              </div>
+
+              <h3>
+                Building Better Everyday Feeding Habits
+                for Cats at Every Life Stage
+              </h3>
+
+              <p>
+                Practical considerations for creating a consistent,
+                balanced and enjoyable feeding routine.
+              </p>
+
+              <a href="#" class="journal-link">
+                Read Article
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+
+          <article class="article-card reveal">
+            <a href="#" class="article-card-image">
+              <img
+                src="Assets/Journal/dog-wellbeing.jpg"
+                alt="Dog enjoying outdoor activity"
+              >
+            </a>
+
+            <div class="article-card-body">
+              <div class="article-meta">
+                <span>Dog</span>
+                <span>Wellbeing</span>
+              </div>
+
+              <h3>
+                Nutrition, Movement and Routine:
+                Supporting an Active Dog
+              </h3>
+
+              <p>
+                A simple guide to building everyday habits that support
+                energy, engagement and overall wellbeing.
+              </p>
+
+              <a href="#" class="journal-link">
+                Read Article
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="journal-more reveal">
+          <a href="#" class="button button-dark">
+            View All Articles
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         NEWSLETTER
+    ====================================================== -->
+
+    <section class="journal-newsletter">
+      <div class="page-inner journal-newsletter-grid reveal">
+
+        <div>
+          <span class="eyebrow eyebrow-light">
+            Stay Informed
+          </span>
+
+          <h2>
+            New Stories,<br>
+            Delivered Thoughtfully.
+          </h2>
+        </div>
+
+        <div class="journal-newsletter-content">
+          <p>
+            Receive selected Pet World stories, pet-care articles
+            and company updates by email.
+          </p>
+
+          <form class="journal-newsletter-form">
+            <input
+              type="email"
+              placeholder="Your email address"
+              aria-label="Email address"
+              required
+            >
+
+            <button type="submit">
+              Subscribe
+              <span aria-hidden="true">→</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-inner footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="Pet World homepage">
+            <img
+                src="Assets/Logo.png"
+                alt="Pet World"
+                class="brand-logo"
+            >
+        </a>
+
+        <p>
+          Nourishing pets.<br>
+          Enriching lives.
+        </p>
+
+        <span class="footer-description">
+          Premium nutrition and care for a better world.
+        </span>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Company</h3>
+
+        <a href="#about">About Us</a>
+        <a href="#company">Our Company</a>
+        <a href="#">Leadership</a>
+        <a href="#">Manufacturing</a>
+        <a href="#purpose">Sustainability</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Brands</h3>
+
+        <a href="#">ProDiet</a>
+        <a href="#">ProBalance</a>
+        <a href="#">Delizios</a>
+        <a href="#">ProVet+</a>
+        <a href="#">View All Brands</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Connect</h3>
+
+        <a href="#newsroom">Newsroom</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+
+
+      <div class="footer-newsletter">
+        <h3>Stay Connected</h3>
+
+        <p>
+          Subscribe to receive company news, updates and stories.
+        </p>
+
+        <form class="newsletter-form">
+          <input
+            type="email"
+            placeholder="Your email address"
+            aria-label="Email address"
+            required
+          >
+
+          <button type="submit" aria-label="Subscribe">
+            →
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="section-inner footer-bottom">
+      <p>© 2026 Pet World. All rights reserved.</p>
+
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <script src="Scripts/script.js"></script>
+</body>
+</html>

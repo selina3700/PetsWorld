@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Pet World is a Malaysian pet care company focused on improving the lives of pets through nutrition, innovation and care."
+  >
+
+  <title>Pet World — Nourishing Pets, Enriching Lives</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="Styling/styles.css">
+  <link rel="stylesheet" href="Styling/contact.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <a href="#home" class="brand" aria-label="Pet World homepage">
+        <img
+            src="Assets/Logo.png"
+            alt="Pet World"
+            class="brand-logo"
+        >
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="commitment.html">Our Commitment</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html" class="active">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="search-button"
+          type="button"
+          aria-label="Open search"
+          id="searchButton"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="M16 16L21 21"></path>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          id="menuToggle"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE MENU
+  ====================================================== -->
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="commitment.html">Our Commitment</a>
+        <a href="journal.html" >Journal</a>
+        <a href="contact.html" class="active">Contact Us</a>
+      </nav>
+
+    <div class="mobile-menu-footer">
+      <p>Nourishing pets.<br>Enriching lives.</p>
+      <span>Pet World Malaysia</span>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       SEARCH OVERLAY
+  ====================================================== -->
+
+  <div class="search-overlay" id="searchOverlay">
+    <button
+      class="search-close"
+      type="button"
+      aria-label="Close search"
+      id="searchClose"
+    >
+      ×
+    </button>
+
+    <div class="search-content">
+      <span class="eyebrow">Search Pet World</span>
+
+      <form class="search-form">
+        <input
+          type="search"
+          placeholder="What are you looking for?"
+          aria-label="Search"
+        >
+
+        <button type="submit">
+          Search
+        </button>
+      </form>
+    </div>
+  </div>
+
+   <main>
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="contact-hero">
+      <div class="page-inner contact-hero-grid">
+
+        <div class="contact-hero-copy reveal">
+          <span class="eyebrow">Contact Us</span>
+
+          <h1>
+            Let’s Start<br>
+            a Conversation.
+          </h1>
+
+          <p>
+            Whether you are a customer, distributor, supplier or
+            international partner, our team is ready to direct your
+            enquiry to the right department.
+          </p>
+        </div>
+
+        <div class="contact-hero-image reveal">
+          <img
+            src="Assets/Contact/contact-hero.jpg"
+            alt="Pet World team supporting customers and business partners"
+          >
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         ENQUIRY FORM
+    ====================================================== -->
+
+    <section class="contact-main">
+      <div class="page-inner contact-main-grid">
+
+        <div class="contact-form-heading reveal">
+          <span class="eyebrow">Enquire Now</span>
+
+          <h2>
+            Tell Us How<br>
+            We Can Help.
+          </h2>
+
+          <p>
+            Complete the form and select the enquiry type that best
+            matches your request.
+          </p>
+        </div>
+
+        <form class="contact-form reveal">
+
+          <div class="form-row">
+            <label class="form-field">
+              <span>Your Name <em>*</em></span>
+              <input
+                type="text"
+                name="name"
+                autocomplete="name"
+                required
+              >
+            </label>
+
+            <label class="form-field">
+              <span>Your Email <em>*</em></span>
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                required
+              >
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label class="form-field">
+              <span>Phone Number</span>
+              <input
+                type="tel"
+                name="phone"
+                autocomplete="tel"
+              >
+            </label>
+
+            <label class="form-field">
+              <span>Enquiry Type</span>
+              <select name="enquiry-type">
+                <option value="">Select one</option>
+                <option value="local">Local Market Enquiry</option>
+                <option value="export">International & Export Enquiry</option>
+                <option value="supplier">Supplier / Service Provider</option>
+                <option value="general">General Enquiry</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span>Subject</span>
+            <input
+              type="text"
+              name="subject"
+            >
+          </label>
+
+          <label class="form-field">
+            <span>Your Message <em>*</em></span>
+            <textarea
+              name="message"
+              rows="7"
+              required
+            ></textarea>
+          </label>
+
+          <div class="form-submit">
+            <p>
+              By submitting this form, you agree that Pet World may use
+              the information provided to respond to your enquiry.
+            </p>
+
+            <button type="submit" class="button button-dark">
+              Send Enquiry
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+        </form>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         MALAYSIA OFFICE
+    ====================================================== -->
+
+    <section class="head-office">
+      <div class="page-inner">
+
+        <div class="contact-section-heading reveal">
+          <span class="eyebrow eyebrow-light">Head Office</span>
+
+          <span class="contact-section-index">01</span>
+        </div>
+
+        <div class="head-office-grid">
+
+          <div class="head-office-title reveal">
+            <h2>
+              Pet World Nutritions<br>
+              Sdn. Bhd.
+            </h2>
+
+            <p class="company-number">
+              200401033610 (672118-D)
+            </p>
+          </div>
+
+          <div class="office-details reveal">
+
+            <article class="office-detail">
+              <span>Address</span>
+
+              <p>
+                No 8, Jln Persiaran Kemajuan,<br>
+                Section 16,<br>
+                40200 Shah Alam,<br>
+                Selangor Darul Ehsan,<br>
+                Malaysia.
+              </p>
+            </article>
+
+            <article class="office-detail">
+              <span>Phone Number</span>
+
+              <a href="tel:+60355183360">
+                +603-5518-3360
+              </a>
+            </article>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         ENQUIRY EMAILS
+    ====================================================== -->
+
+    <section class="contact-departments">
+      <div class="page-inner">
+
+        <div class="contact-section-heading reveal">
+          <span class="eyebrow">Direct Enquiries</span>
+
+          <span class="contact-section-index contact-section-index-dark">03</span>
+        </div>
+
+        <div class="department-grid">
+
+          <a
+            href="mailto:export@petworld.com.my"
+            class="department-card reveal"
+          >
+            <span class="department-number">01</span>
+
+            <div>
+              <h3>International Market<br>& Export Enquiries</h3>
+              <p>export@petworld.com.my</p>
+            </div>
+
+            <span class="department-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="mailto:sales@petworld.com.my"
+            class="department-card reveal"
+          >
+            <span class="department-number">02</span>
+
+            <div>
+              <h3>Local Market<br>Enquiries</h3>
+              <p>sales@petworld.com.my</p>
+            </div>
+
+            <span class="department-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            href="mailto:supplier@petworld.com.my"
+            class="department-card reveal"
+          >
+            <span class="department-number">03</span>
+
+            <div>
+              <h3>Service Providers<br>& Suppliers</h3>
+              <p>supplier@petworld.com.my</p>
+            </div>
+
+            <span class="department-arrow" aria-hidden="true">↗</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         REGIONAL OFFICES
+    ====================================================== -->
+
+    <section class="regional-offices">
+      <div class="page-inner">
+
+        <div class="regional-heading reveal">
+          <div>
+            <span class="eyebrow">Regional Offices</span>
+
+            <h2>
+              Connected Across<br>
+              Southeast Asia.
+            </h2>
+          </div>
+
+          <p>
+            Our regional presence helps Pet World work more closely
+            with local partners, customers and markets.
+          </p>
+        </div>
+
+        <div class="regional-office-grid">
+
+          <article class="regional-office-card reveal">
+            <span class="regional-country">Thailand</span>
+
+            <h3>Pet World (Thailand) Ltd</h3>
+
+            <p>
+              184/32 Forum Tower, 12Ath Floor,<br>
+              Ratchadapisek Road, Huaykwang,<br>
+              Huaykwang District,<br>
+              Bangkok 10320, Thailand.
+            </p>
+          </article>
+
+          <article class="regional-office-card reveal">
+            <span class="regional-country">Indonesia</span>
+
+            <h3>PT Pet World Indonesia</h3>
+
+            <p>
+              Kawasan Multiguna Taman Tekno<br>
+              Blok B No. 3A BSD Sektor XI,<br>
+              Setu, Kec. Setu, Kota Tangerang Selatan,<br>
+              Banten 15310, Indonesia.
+            </p>
+
+            <a href="tel:+622175874773">
+              +62-21-75874773
+            </a>
+          </article>
+
+          <article class="regional-office-card reveal">
+            <span class="regional-country">Philippines</span>
+
+            <h3>PWN Philippines Venture, Inc</h3>
+
+            <p>
+              Level 24 Philippine Stock Exchange Tower,<br>
+              One Bonifacio High Street, 28th Street<br>
+              corner 5th Avenue, Bonifacio Global City,<br>
+              1643 Taguig City, NCR, Fourth District.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         CLOSING CTA
+    ====================================================== -->
+
+    <section class="contact-cta">
+      <div class="page-inner contact-cta-grid reveal">
+
+        <div>
+          <span class="eyebrow eyebrow-light">
+            Partner With Pet World
+          </span>
+
+          <h2>
+            Local Expertise.<br>
+            Regional Reach.
+          </h2>
+        </div>
+
+        <div class="contact-cta-copy">
+          <p>
+            Speak with our team about distribution, export,
+            supply or other business opportunities.
+          </p>
+
+          <a
+            href="mailto:export@petworld.com.my"
+            class="button button-light"
+          >
+            Start a Conversation
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+ 
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-inner footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="Pet World homepage">
+            <img
+                src="Assets/Logo.png"
+                alt="Pet World"
+                class="brand-logo"
+            >
+        </a>
+
+        <p>
+          Nourishing pets.<br>
+          Enriching lives.
+        </p>
+
+        <span class="footer-description">
+          Premium nutrition and care for a better world.
+        </span>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Company</h3>
+
+        <a href="#about">About Us</a>
+        <a href="#company">Our Company</a>
+        <a href="#">Leadership</a>
+        <a href="#">Manufacturing</a>
+        <a href="#purpose">Sustainability</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Brands</h3>
+
+        <a href="#">ProDiet</a>
+        <a href="#">ProBalance</a>
+        <a href="#">Delizios</a>
+        <a href="#">ProVet+</a>
+        <a href="#">View All Brands</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Connect</h3>
+
+        <a href="#newsroom">Newsroom</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+
+
+      <div class="footer-newsletter">
+        <h3>Stay Connected</h3>
+
+        <p>
+          Subscribe to receive company news, updates and stories.
+        </p>
+
+        <form class="newsletter-form">
+          <input
+            type="email"
+            placeholder="Your email address"
+            aria-label="Email address"
+            required
+          >
+
+          <button type="submit" aria-label="Subscribe">
+            →
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="section-inner footer-bottom">
+      <p>© 2026 Pet World. All rights reserved.</p>
+
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <script src="Scripts/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Pet World is a Malaysian pet care company focused on improving the lives of pets through nutrition, innovation and care."
+  >
+
+  <title>Pet World — Nourishing Pets, Enriching Lives</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="Styling/styles.css">
+  <link rel="stylesheet" href="Styling/commitment.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <a href="#home" class="brand" aria-label="Pet World homepage">
+        <img
+            src="Assets/Logo.png"
+            alt="Pet World"
+            class="brand-logo"
+        >
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="commitment.html" class="active">Our Commitment</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="search-button"
+          type="button"
+          aria-label="Open search"
+          id="searchButton"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="M16 16L21 21"></path>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          id="menuToggle"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE MENU
+  ====================================================== -->
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#brands">Brands</a>
+      <a href="#company">Our Company</a>
+      <a href="#purpose">Sustainability</a>
+      <a href="#careers">Careers</a>
+      <a href="#newsroom">Newsroom</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="mobile-menu-footer">
+      <p>Nourishing pets.<br>Enriching lives.</p>
+      <span>Pet World Malaysia</span>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       SEARCH OVERLAY
+  ====================================================== -->
+
+  <div class="search-overlay" id="searchOverlay">
+    <button
+      class="search-close"
+      type="button"
+      aria-label="Close search"
+      id="searchClose"
+    >
+      ×
+    </button>
+
+    <div class="search-content">
+      <span class="eyebrow">Search Pet World</span>
+
+      <form class="search-form">
+        <input
+          type="search"
+          placeholder="What are you looking for?"
+          aria-label="Search"
+        >
+
+        <button type="submit">
+          Search
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="commitment-hero">
+
+      <div class="commitment-hero-image">
+        <img
+          src="Assets/Commitment.avif"
+          alt="A pet and its owner representing Pet World's commitment"
+        >
+      </div>
+
+      <div class="commitment-hero-overlay"></div>
+
+      <div class="page-inner commitment-hero-inner">
+        <div class="commitment-hero-content reveal">
+
+          <span class="eyebrow eyebrow-light">
+            Our Commitment
+          </span>
+
+          <h1>
+            Better for Pets.<br>
+            Better for the Planet.
+          </h1>
+
+          <p>
+            Our responsibility goes beyond the food we make. We are
+            committed to protecting animal welfare, strengthening quality
+            standards and pursuing more responsible ways of operating.
+          </p>
+
+          <a href="#commitmentPillars" class="button">
+            Explore Our Commitments
+            <span aria-hidden="true">↓</span>
+          </a>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         INTRODUCTION
+    ====================================================== -->
+
+    <section class="commitment-intro" id="commitmentPillars">
+      <div class="page-inner commitment-intro-grid">
+
+        <div class="commitment-intro-heading reveal">
+          <span class="eyebrow">Our Responsibility</span>
+
+          <h2>
+            Progress Built<br>
+            on Purpose.
+          </h2>
+        </div>
+
+        <div class="commitment-intro-copy reveal">
+          <p class="commitment-intro-lead">
+            We are committed to the health and safety of pets and
+            the world they share with us.
+          </p>
+
+          <p>
+            This means producing high-quality nutrition while continuing
+            to seek solutions that support animal welfare, responsible
+            sourcing, environmental progress and trustworthy manufacturing.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         MARINE ECOSYSTEM
+    ====================================================== -->
+
+    <section class="commitment-feature">
+      <div class="page-inner commitment-feature-grid">
+
+        <div class="commitment-feature-image reveal">
+          <img
+            src="Assets/Dolphin.png"
+            alt="Marine wildlife representing responsible seafood sourcing"
+          >
+        </div>
+
+        <div class="commitment-feature-content reveal">
+          <span class="eyebrow">Marine Ecosystem Welfare</span>
+
+          <h2>
+            Protecting More <br>
+            Than the Pets We Feed.
+          </h2>
+
+          <p>
+            Pet World values the lives of endangered marine animals.
+            Its production approach includes Dolphin Safe and Turtle
+            Safe considerations.
+          </p>
+
+          <p>
+            Responsible seafood sourcing also forms part of the company’s
+            sustainability journey, including the use of seafood from
+            MSC-certified fisheries in selected Delizios products.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         PACKAGING
+    ====================================================== -->
+
+    <section class="commitment-feature commitment-feature-dark commitment-feature-reverse">
+      <div class="page-inner commitment-feature-grid">
+
+        <div class="commitment-feature-image reveal">
+          <img
+            src="Assets/Footprint.png"
+            alt="Recyclable packaging materials"
+          >
+        </div>
+
+        <div class="commitment-feature-content reveal">
+          <span class="eyebrow eyebrow-light">Reducing Our Footprint</span>
+
+          <h2>
+            Rethinking Materials<br>
+            and Packaging.
+          </h2>
+
+          <p>
+            Pet World is working toward changing packaging materials
+            to recyclable alternatives as part of its environmental
+            policy and wider sustainability efforts.
+          </p>
+
+          <p>
+            This reflects an ongoing process of identifying solutions
+            that are better for the environment while remaining practical
+            for products, partners and consumers.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =====================================================
+         QUALITY ASSURANCE
+    ====================================================== -->
+
+    <section class="assurance-section">
+      <div class="page-inner">
+
+        <div class="assurance-heading reveal">
+          <div>
+            <span class="eyebrow">Quality Assurance</span>
+
+            <h2>
+              Standards Behind<br>
+              Every Product.
+            </h2>
+          </div>
+
+          <p>
+            Pet World’s products are manufactured under controlled
+            quality-management and food-safety processes.
+          </p>
+        </div>
+
+        <div class="assurance-grid">
+
+          <article class="assurance-card reveal">
+            <div class="assurance-logo">
+            <img
+                src="Assets/ISO.png"
+            >
+            </div>
+            <h3>ISO 9001:2000</h3>
+            <p>
+              Products are produced under a manufacturing and quality
+              management system designed to meet required standards.
+            </p>
+          </article>
+
+          <article class="assurance-card reveal">
+            <div class="assurance-logo">
+            <img
+                src="Assets/HACCP Logo.png"
+            >
+            </div>
+            <h3>GMP & HACCP</h3>
+            <p>
+              Manufacturing processes are monitored to support compliance,
+              product quality and consumer confidence.
+            </p>
+          </article>
+
+          <article class="assurance-card reveal">
+            <div class="assurance-logo">
+            <img
+                src="Assets/Suci Bersih.png"
+            >
+            </div>
+            <h3>SUCI BERSIH</h3>
+            <p>
+              Products carry SUCI BERSIH certification to support the
+              expectations of consumers in different markets.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-inner footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="Pet World homepage">
+            <img
+                src="Assets/Logo.png"
+                alt="Pet World"
+                class="brand-logo"
+            >
+        </a>
+
+        <p>
+          Nourishing pets.<br>
+          Enriching lives.
+        </p>
+
+        <span class="footer-description">
+          Premium nutrition and care for a better world.
+        </span>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Company</h3>
+
+        <a href="#about">About Us</a>
+        <a href="#company">Our Company</a>
+        <a href="#">Leadership</a>
+        <a href="#">Manufacturing</a>
+        <a href="#purpose">Sustainability</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Brands</h3>
+
+        <a href="#">ProDiet</a>
+        <a href="#">ProBalance</a>
+        <a href="#">Delizios</a>
+        <a href="#">ProVet+</a>
+        <a href="#">View All Brands</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Connect</h3>
+
+        <a href="#newsroom">Newsroom</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+
+
+      <div class="footer-newsletter">
+        <h3>Stay Connected</h3>
+
+        <p>
+          Subscribe to receive company news, updates and stories.
+        </p>
+
+        <form class="newsletter-form">
+          <input
+            type="email"
+            placeholder="Your email address"
+            aria-label="Email address"
+            required
+          >
+
+          <button type="submit" aria-label="Subscribe">
+            →
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="section-inner footer-bottom">
+      <p>© 2026 Pet World. All rights reserved.</p>
+
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <script src="Scripts/script.js"></script>
+</body>
+</html>

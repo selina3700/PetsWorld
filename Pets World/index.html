@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Pet World is a Malaysian pet care company focused on improving the lives of pets through nutrition, innovation and care."
+  >
+
+  <title>Pet World — Nourishing Pets, Enriching Lives</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="Styling/styles.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <a href="#home" class="brand" aria-label="Pet World homepage">
+        <img
+            src="Assets/Logo.png"
+            alt="Pet World"
+            class="brand-logo"
+        >
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="commitment.html">Our Commitment</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          class="search-button"
+          type="button"
+          aria-label="Open search"
+          id="searchButton"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="M16 16L21 21"></path>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          id="menuToggle"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE MENU
+  ====================================================== -->
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="brands.html">Our Brands</a>
+        <a href="facilities.html">Our Facilities</a>
+        <a href="#purpose">Our Commitment</a>
+        <a href="#careers">Journal</a>
+        <a href="#newsroom">Contact Us</a>
+      </nav>
+
+    <div class="mobile-menu-footer">
+      <p>Nourishing pets.<br>Enriching lives.</p>
+      <span>Pet World Malaysia</span>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       SEARCH OVERLAY
+  ====================================================== -->
+
+  <div class="search-overlay" id="searchOverlay">
+    <button
+      class="search-close"
+      type="button"
+      aria-label="Close search"
+      id="searchClose"
+    >
+      ×
+    </button>
+
+    <div class="search-content">
+      <span class="eyebrow">Search Pet World</span>
+
+      <form class="search-form">
+        <input
+          type="search"
+          placeholder="What are you looking for?"
+          aria-label="Search"
+        >
+
+        <button type="submit">
+          Search
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <main>
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero" id="home">
+
+      <div class="hero-background">
+        <img
+          src="Assets/PetWorldHQ.png"
+          alt="Pet World Headquarters"
+        >
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-inner">
+        <div class="hero-content reveal">
+
+          <span class="hero-eyebrow">
+            Pet World Malaysia
+          </span>
+
+          <h1>
+            Nourishing Pets.<br>
+            Enriching Lives.
+          </h1>
+
+          <p>
+            Since 2004, Pet World has been dedicated to improving the lives
+            of pets through trusted nutrition, thoughtful innovation and care.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#company" class="button button-light">
+              Our Company
+
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a href="#about" class="text-link">
+              Discover Our Story
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero-statistics">
+        <article>
+          <strong data-count="20">0</strong>
+          <span>Years of Experience</span>
+        </article>
+
+        <article>
+          <strong data-count="1000">0</strong>
+          <span>Products Distributed</span>
+        </article>
+
+        <article>
+          <strong data-count="50">0</strong>
+          <span>Million Happy Pets</span>
+        </article>
+
+        <article>
+          <strong data-count="15">0</strong>
+          <span>Countries</span>
+        </article>
+      </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         ABOUT
+    ====================================================== -->
+
+    <section class="about-section section" id="about">
+
+      <div class="section-inner about-layout">
+
+        <div class="about-copy reveal">
+          <span class="eyebrow">Who We Are</span>
+
+          <h2>
+            A Malaysian Company<br>
+            With a Passion for Pets
+          </h2>
+
+          <p>
+            From humble beginnings to becoming a trusted pet care company,
+            our journey has always been guided by quality, responsibility
+            and a genuine love for animals.
+          </p>
+
+          <p>
+            We work closely with nutrition specialists, retailers and
+            partners to deliver products and services that support healthier,
+            happier lives for pets and the people who care for them.
+          </p>
+
+          <a href="#" class="button button-dark">
+            Our Story
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="about-visual reveal">
+          <img
+            src="assets/Staff.png"
+            alt="Pet World Community"
+          >
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================================
+     PURPOSE
+====================================================== -->
+
+<section class="purpose-section" id="purpose">
+
+  <div class="purpose-image">
+    <img
+      src="Assets/purpose-pets.jpg"
+      alt="A person caring for a dog"
+    >
+  </div>
+
+  <div class="purpose-overlay"></div>
+
+  <div class="section-inner purpose-inner">
+
+    <div class="purpose-content reveal">
+      <span class="eyebrow eyebrow-light">
+        Our Purpose
+      </span>
+
+      <h2>
+        Better Nutrition.<br>
+        Better World.
+      </h2>
+
+      <p>
+        We are committed to building a better future for pets, people
+        and the planet through responsible business practices,
+        thoughtful partnerships and sustainable progress.
+      </p>
+
+      <a href="#" class="button button-outline-light">
+        Our Commitments
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <div class="purpose-brands reveal">
+      <span class="purpose-brands-label">
+        Our Brands
+      </span>
+
+        <div class="purpose-brand-grid">
+            <a href="#" aria-label="ProDiet">
+                <img src="Assets/Brands/ProDiet Logo.png" alt="ProDiet">
+            </a>
+
+            <a href="#" aria-label="ProBalance">
+                <img src="Assets/Brands/Delizios Logo.png" alt="ProBalance">
+            </a>
+
+            <a href="#" aria-label="Delizios">
+                <img src="Assets/Brands/ProBalance Logo.jpeg" alt="Delizios">
+            </a>
+
+            <a href="#" aria-label="ProVet Plus">
+                <img src="Assets/Brands/LeGourmet Logo.png" alt="ProVet+">
+            </a>
+
+            <a href="#" aria-label="Feline">
+                <img src="Assets/Brands/NaturalClump Logo.png" alt="Feline">
+            </a>
+
+            <a href="#" aria-label="Feline">
+                <img src="Assets/Brands/ProVet+.png" alt="Feline">
+            </a>
+        </div>
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- =====================================================
+         CAREERS
+    ====================================================== -->
+
+    <section class="careers-section section" id="careers">
+
+      <div class="section-inner careers-layout">
+
+        <div class="careers-copy reveal">
+          <span class="eyebrow">Careers</span>
+
+          <h2>
+            Be Part of Something<br>
+            Meaningful.
+          </h2>
+
+          <p>
+            At Pet World, our work begins with passion and purpose.
+            Join a team that believes in growing together, sharing ideas
+            and making a positive difference for pets.
+          </p>
+
+          <a href="#" class="button button-dark">
+            View Open Positions
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="careers-image reveal">
+          <img
+            src="Assets/Careers.jpeg"
+            alt="Pet World team members collaborating"
+          >
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="site-footer">
+
+    <div class="section-inner footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="Pet World homepage">
+            <img
+                src="Assets/Logo.png"
+                alt="Pet World"
+                class="brand-logo"
+            >
+        </a>
+
+        <p>
+          Nourishing pets.<br>
+          Enriching lives.
+        </p>
+
+        <span class="footer-description">
+          Premium nutrition and care for a better world.
+        </span>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Company</h3>
+
+        <a href="#about">About Us</a>
+        <a href="#company">Our Company</a>
+        <a href="#">Leadership</a>
+        <a href="#">Manufacturing</a>
+        <a href="#purpose">Sustainability</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Brands</h3>
+
+        <a href="#">ProDiet</a>
+        <a href="#">ProBalance</a>
+        <a href="#">Delizios</a>
+        <a href="#">ProVet+</a>
+        <a href="#">View All Brands</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Connect</h3>
+
+        <a href="#newsroom">Newsroom</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+        <a href="#">FAQs</a>
+      </div>
+
+
+      <div class="footer-newsletter">
+        <h3>Stay Connected</h3>
+
+        <p>
+          Subscribe to receive company news, updates and stories.
+        </p>
+
+        <form class="newsletter-form">
+          <input
+            type="email"
+            placeholder="Your email address"
+            aria-label="Email address"
+            required
+          >
+
+          <button type="submit" aria-label="Subscribe">
+            →
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="section-inner footer-bottom">
+      <p>© 2026 Pet World. All rights reserved.</p>
+
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+
+  </footer>
+
+
+  <script src="Scripts/script.js"></script>
+</body>
+</html>

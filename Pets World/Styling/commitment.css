@@ -1,0 +1,619 @@
+/* =========================================================
+   PET WORLD — COMMITMENT PAGE
+========================================================= */
+
+.page-inner {
+  width: min(
+    calc(100% - (var(--side-padding) * 2)),
+    var(--page-width)
+  );
+
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.commitment-hero {
+  position: relative;
+
+  min-height: 700px;
+  padding-top: var(--header-height);
+
+  overflow: hidden;
+
+  background: var(--black);
+  color: var(--white);
+}
+
+.commitment-hero-image,
+.commitment-hero-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.commitment-hero-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  filter: none;
+}
+
+.commitment-hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.92) 0%,
+      rgba(0, 0, 0, 0.67) 42%,
+      rgba(0, 0, 0, 0.13) 78%,
+      rgba(0, 0, 0, 0) 100%
+    );
+}
+
+.commitment-hero-inner {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+
+  min-height: calc(700px - var(--header-height));
+  padding: 80px 0;
+}
+
+.commitment-hero-content {
+  width: min(760px, 65%);
+}
+
+.commitment-hero h1 {
+  margin-bottom: 30px;
+
+  font-size: clamp(3.8rem, 6vw, 6.8rem);
+  font-weight: 650;
+  letter-spacing: -0.065em;
+  line-height: 0.94;
+}
+
+.commitment-hero-content p {
+  max-width: 600px;
+  margin-bottom: 38px;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.commitment-intro {
+  padding: 75px 0 55px;
+}
+
+.commitment-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: start;
+
+  gap: clamp(55px, 8vw, 125px);
+}
+
+.commitment-intro-heading h2,
+.assurance-heading h2,
+.commitment-cta h2 {
+  margin-bottom: 0;
+
+  font-size: clamp(3rem, 5vw, 5.5rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+
+.commitment-intro-copy {
+  max-width: 600px;
+}
+
+.commitment-intro-copy p {
+  color: #626262;
+
+  line-height: 1.85;
+}
+
+.commitment-intro-lead {
+  color: var(--black) !important;
+
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 1.8vw, 1.7rem);
+  font-weight: 500;
+  line-height: 1.5 !important;
+}
+
+
+/* =========================================================
+   PILLARS
+========================================================= */
+
+.commitment-pillars {
+  padding-bottom: 75px;
+
+  background: var(--white);
+}
+
+.commitment-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  border-top: 1px solid var(--border-light);
+  border-left: 1px solid var(--border-light);
+}
+
+.commitment-pillar {
+  min-height: 315px;
+  padding: 36px 30px;
+
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.commitment-pillar-number {
+  display: block;
+
+  margin-bottom: 78px;
+
+  color: #a5a5a5;
+
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+}
+
+.commitment-pillar h3 {
+  margin-bottom: 18px;
+
+  font-size: clamp(1.6rem, 2.2vw, 2.3rem);
+}
+
+.commitment-pillar p {
+  margin-bottom: 0;
+
+  color: #646464;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   FEATURE SECTIONS
+========================================================= */
+
+.commitment-feature {
+  padding: 75px 0;
+
+  background: var(--white);
+}
+
+.commitment-feature-dark {
+  background: var(--black);
+  color: var(--white);
+}
+
+.commitment-feature-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(380px, 0.85fr);
+  align-items: center;
+
+  gap: clamp(55px, 8vw, 125px);
+}
+
+.commitment-feature-reverse .commitment-feature-image {
+  order: 2;
+}
+
+.commitment-feature-reverse .commitment-feature-content {
+  order: 1;
+}
+
+.commitment-feature-image {
+  min-height: 550px;
+
+  overflow: hidden;
+
+  background: #e5e5e3;
+}
+
+.commitment-feature-image img {
+  width: 100%;
+  height: 550px;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 700ms ease;
+}
+
+.commitment-feature:hover .commitment-feature-image img {
+  transform: scale(1.025);
+}
+
+.commitment-feature-content {
+  max-width: 570px;
+}
+
+.commitment-index {
+  display: block;
+
+  margin-bottom: 30px;
+
+  color: #a9a9a9;
+
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.commitment-feature-content h2,
+.sourcing-content h2,
+.community-content h2 {
+  margin-bottom: 28px;
+
+  font-size: clamp(2.9rem, 4.3vw, 5rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+
+.commitment-feature-content p,
+.sourcing-content p {
+  color: #626262;
+
+  line-height: 1.85;
+}
+
+.commitment-feature-dark .commitment-feature-content p {
+  color: rgba(255, 255, 255, 0.64);
+}
+
+
+/* =========================================================
+   QUALITY ASSURANCE
+========================================================= */
+
+.assurance-section {
+  padding: 80px 0;
+
+  background: var(--white);
+}
+
+.assurance-heading {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+
+  gap: clamp(50px, 8vw, 120px);
+
+  margin-bottom: 55px;
+}
+
+.assurance-heading p {
+  align-self: end;
+
+  max-width: 500px;
+  margin-bottom: 0;
+
+  color: #626262;
+
+  line-height: 1.8;
+}
+
+.assurance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  border-top: 1px solid var(--border-light);
+  border-left: 1px solid var(--border-light);
+}
+
+.assurance-card {
+  min-height: 330px;
+  padding: 36px 30px;
+
+  border-right: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.assurance-card .assurance-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100px;
+  margin-bottom: 26px;
+
+  overflow: hidden;
+}
+
+.assurance-card .assurance-logo img {
+  display: block;
+
+  width: 100px !important;
+  height: 100px !important;
+
+  margin: 0 auto;
+
+  object-fit: contain !important;
+  object-position: center;
+
+  filter: none !important;
+}
+
+.assurance-card h3 {
+  margin-bottom: 17px;
+
+  font-size: clamp(1.6rem, 2.2vw, 2.3rem);
+}
+
+.assurance-card p {
+  margin-bottom: 0;
+
+  color: #646464;
+
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   SOURCING
+========================================================= */
+
+.sourcing-section {
+  padding: 80px 0;
+
+  background: var(--off-white);
+}
+
+.sourcing-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+
+  gap: clamp(55px, 8vw, 125px);
+}
+
+.sourcing-content {
+  max-width: 570px;
+}
+
+.sourcing-image img {
+  width: 100%;
+  height: 560px;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+
+/* =========================================================
+   COMMUNITY
+========================================================= */
+
+.community-section {
+  position: relative;
+
+  min-height: 650px;
+
+  overflow: hidden;
+
+  background: var(--black);
+  color: var(--white);
+}
+
+.community-image,
+.community-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.community-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.community-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.9) 0%,
+      rgba(0, 0, 0, 0.66) 48%,
+      rgba(0, 0, 0, 0.15) 100%
+    );
+}
+
+.community-inner {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 650px;
+  padding: 80px 0;
+}
+
+.community-content {
+  max-width: 620px;
+}
+
+.community-content p {
+  max-width: 540px;
+  margin-bottom: 35px;
+
+  color: rgba(255, 255, 255, 0.68);
+
+  line-height: 1.85;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.commitment-cta {
+  padding: 85px 0;
+
+  background: var(--black);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+
+  color: var(--white);
+}
+
+.commitment-cta-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: end;
+
+  gap: clamp(60px, 8vw, 120px);
+}
+
+.commitment-cta-copy {
+  max-width: 520px;
+}
+
+.commitment-cta-copy p {
+  margin-bottom: 30px;
+
+  color: rgba(255, 255, 255, 0.62);
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+  .commitment-hero-content {
+    width: 76%;
+  }
+
+  .commitment-feature-grid,
+  .sourcing-grid {
+    grid-template-columns: 1fr 0.9fr;
+
+    gap: 55px;
+  }
+
+  .commitment-feature-image,
+  .commitment-feature-image img,
+  .sourcing-image img {
+    min-height: 480px;
+    height: 480px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 760px) {
+  .commitment-hero,
+  .commitment-hero-inner {
+    min-height: 680px;
+  }
+
+  .commitment-hero-inner {
+    align-items: flex-end;
+
+    padding: 120px 0 70px;
+  }
+
+  .commitment-hero-overlay {
+    background:
+      linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.92) 0%,
+        rgba(0, 0, 0, 0.2) 100%
+      );
+  }
+
+  .commitment-hero-content {
+    width: 100%;
+  }
+
+  .commitment-hero h1 {
+    font-size: clamp(3.1rem, 12vw, 5rem);
+  }
+
+  .commitment-intro-grid,
+  .commitment-feature-grid,
+  .assurance-heading,
+  .sourcing-grid,
+  .commitment-cta-grid {
+    grid-template-columns: 1fr;
+
+    gap: 38px;
+  }
+
+  .commitment-pillars-grid,
+  .assurance-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .commitment-feature-reverse .commitment-feature-image,
+  .commitment-feature-reverse .commitment-feature-content {
+    order: initial;
+  }
+
+  .commitment-feature-image,
+  .commitment-feature-image img,
+  .sourcing-image img {
+    min-height: 400px;
+    height: 400px;
+  }
+
+  .community-section,
+  .community-inner {
+    min-height: 700px;
+  }
+
+  .community-inner {
+    align-items: flex-end;
+
+    padding: 75px 0;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 430px) {
+  .commitment-hero h1 {
+    font-size: 3rem;
+  }
+
+  .commitment-intro-heading h2,
+  .assurance-heading h2,
+  .commitment-cta h2 {
+    font-size: 2.65rem;
+  }
+
+  .commitment-feature-content h2,
+  .sourcing-content h2,
+  .community-content h2 {
+    font-size: 2.7rem;
+  }
+}
